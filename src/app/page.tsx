@@ -37,9 +37,12 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="relative bg-black overflow-x-hidden">
+    <div
+      className="relative bg-black overflow-x-hidden"
+      suppressHydrationWarning
+    >
       {/* Global Animated Background - Fixed with Multiple Layers */}
-      <div className="fixed inset-0 z-0">
+      <div className="fixed inset-0 z-0" suppressHydrationWarning>
         {/* Primary gradient blobs */}
         <div className="absolute top-1/4 left-1/4 w-64 md:w-96 h-64 md:h-96 bg-emerald-500/40 rounded-full blur-3xl animate-pulse"></div>
         <div
@@ -129,7 +132,7 @@ export default function Home() {
         ></div>
       </div>
 
-      <div className="relative z-10">
+      <div className="relative z-10" suppressHydrationWarning>
         <Header />
         <Hero />
 
