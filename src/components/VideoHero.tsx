@@ -21,8 +21,7 @@ export default function VideoHero() {
             Welcome to Gande Tex
           </h1>
           <p className="text-xl sm:text-2xl md:text-3xl font-light mb-8 animate-fade-in">
-            Transforming textile management since 2021 through quality,
-            sustainability, and partnership
+            From trusted retail brand to B2B textile excellence since 2021
           </p>
           <button className="bg-white text-slate-900 px-8 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-all duration-300 animate-fade-in">
             Get Started

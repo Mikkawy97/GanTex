@@ -12,7 +12,6 @@ export default function Home() {
   const [isMobile, setIsMobile] = useState(false);
 
   useEffect(() => {
-    // Check if mobile on mount
     const checkMobile = () => {
       setIsMobile(window.innerWidth <= 768);
     };
@@ -138,7 +137,7 @@ export default function Home() {
 
         {/* Modern About Section */}
         <section className="relative min-h-screen flex items-center py-16 md:py-32">
-          {/* Multi-layer gradient overlay with melting effect */}
+          {/* Section gradient overlay */}
           <div
             className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-black/80 transition-all duration-1000"
             style={{
@@ -179,11 +178,10 @@ export default function Home() {
                 </h2>
                 <p className="text-base md:text-lg lg:text-xl text-slate-300 leading-relaxed mb-6 md:mb-8">
                   Gande Tex began as a trusted retail brand in home linens and
-                  evolved into a textile manufacturing and management company
-                  built on quality, sustainability, and partnership. We oversee
-                  the full textile process — from supply to care — ensuring
-                  consistency and efficiency for our clients across Egypt's
-                  hospitality industry.
+                  evolved into a textile manufacturing and management company.
+                  Since 2021, we've built our foundation on quality,
+                  sustainability, and partnership — overseeing the full textile
+                  process from supply to care for Egypt's hospitality industry.
                 </p>
                 <div className="flex flex-col sm:flex-row flex-wrap gap-3 md:gap-4">
                   <Link
@@ -493,20 +491,10 @@ export default function Home() {
 
         {/* CTA Section with Modern Design */}
         <section className="relative py-16 md:py-32 overflow-hidden">
-          {/* Final melting gradients */}
-          <div
-            className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/50 transition-all duration-1000"
-            style={{ opacity: Math.min((scrollY - 3000) / 400, 0.8) }}
-          ></div>
-          <div
-            className="absolute inset-0 bg-gradient-to-r from-emerald-900/30 via-cyan-900/30 to-purple-900/30 transition-all duration-1000"
-            style={{
-              opacity: Math.min((scrollY - 3200) / 400, 0.6),
-              transform: `translateX(${
-                Math.sin((scrollY - 3000) * 0.002) * 50
-              }px)`,
-            }}
-          ></div>
+          <div className="absolute inset-0">
+            <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl"></div>
+            <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl"></div>
+          </div>
 
           <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
             <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white mb-4 md:mb-6 leading-tight">
@@ -518,7 +506,7 @@ export default function Home() {
             </h2>
             <p className="text-base md:text-lg lg:text-xl text-slate-300 mb-8 md:mb-12 max-w-2xl mx-auto">
               Join leading hotels, restaurants, and hospitality businesses who
-              trust Gande Tex for complete textile solutions
+              trust us for complete textile solutions
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
@@ -554,15 +542,13 @@ export default function Home() {
                   className="h-16 w-auto object-contain mb-4"
                 />
                 <p className="text-sm text-slate-600 dark:text-slate-400 max-w-sm">
-                  Transforming textile management since 2021 through quality,
-                  sustainability, and partnership. Building a smarter, more
-                  sustainable future for businesses across Egypt.
+                  Transforming textile management since 2021. Building a
+                  smarter, more sustainable future for Egypt's hospitality
+                  industry.
                 </p>
               </div>
               <div>
-                <h5 className="font-semibold mb-4 text-sm text-white">
-                  Quick Links
-                </h5>
+                <h5 className="font-semibold mb-4 text-sm">Quick Links</h5>
                 <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-400">
                   <li>
                     <Link
@@ -590,7 +576,7 @@ export default function Home() {
                   </li>
                   <li>
                     <Link
-                      className="hover:text-emerald-600 dark:hover:text-emerald-500 transition-colors "
+                      className="hover:text-emerald-600 dark:hover:text-emerald-500 transition-colors"
                       href="/contact"
                     >
                       Contact
@@ -599,9 +585,7 @@ export default function Home() {
                 </ul>
               </div>
               <div>
-                <h5 className="font-semibold mb-4 text-sm text-white">
-                  Contact
-                </h5>
+                <h5 className="font-semibold mb-4 text-sm">Contact</h5>
                 <p className="text-sm text-slate-600 dark:text-slate-400">
                   37 Ibrahim Street
                   <br />

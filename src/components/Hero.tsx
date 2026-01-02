@@ -57,13 +57,13 @@ export default function Hero() {
             animationFillMode: "forwards",
           }}
         >
-          <div className="inline-flex items-center gap-2 px-3 md:px-4 py-1.5 md:py-2 bg-emerald-500/10 border border-emerald-500/20 rounded-full backdrop-blur-sm">
+          <div className="inline-flex items-center gap-2 px-3 md:px-4 py-1.5 md:py-2 bg-emerald-500/10 border border-emerald-500/20 rounded-full backdrop-blur-sm mt-0 md:mt-7 lg:mt-12">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
             </span>
             <span className="text-emerald-400 text-xs md:text-sm font-semibold">
-              Elevating Textile Standards Since 2008
+              Building the Future of Textile Management Since 2021
             </span>
           </div>
         </div>
@@ -77,7 +77,7 @@ export default function Hero() {
             animationFillMode: "forwards",
           }}
         >
-          <span className="block text-white mb-2 md:mb-4">Premium</span>
+          <span className="block text-white mb-2 md:mb-4">Complete</span>
           <span className="block bg-gradient-to-r from-emerald-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent animate-gradient">
             Textile Solutions
           </span>
@@ -92,8 +92,9 @@ export default function Hero() {
             animationFillMode: "forwards",
           }}
         >
-          Delivering excellence in linen management, custom uniforms, and luxury
-          bedding to Egypt's finest hotels and restaurants
+          From trusted retail brand to comprehensive textile manufacturing and
+          management partner — transforming Egypt's hospitality industry with
+          quality and sustainability
         </p>
 
         {/* CTA Buttons */}
@@ -132,10 +133,10 @@ export default function Hero() {
           }}
         >
           {[
-            { number: "500+", label: "Clients" },
-            { number: "15+", label: "Years" },
-            { number: "99%", label: "Satisfaction" },
-            { number: "24/7", label: "Support" },
+            { number: "2021", label: "Established" },
+            { number: "B2B", label: "Focus" },
+            { number: "2026", label: "Regional Goal" },
+            { number: "100%", label: "Quality" },
           ].map((stat, index) => (
             <div key={index} className="text-center group">
               <div className="text-3xl sm:text-4xl md:text-5xl font-bold bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent mb-1 md:mb-2 group-hover:scale-110 transition-transform">
